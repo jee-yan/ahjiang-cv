@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ah Jiang · 阿江</title>
+<meta name="description" content="Ah Jiang 的小角落 — 衣服、照片和慢悠悠的日子。">
+<style>
+  :root{
+    --bg:#faf6f0; --ink:#33302b; --muted:#8a8175; --accent:#a26769; --card:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",serif;line-height:1.7}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  header{padding:64px 0 8px;text-align:center}
+  header .en{letter-spacing:.35em;font-size:12px;color:var(--muted);text-transform:uppercase}
+  header h1{font-size:44px;font-weight:600;margin:10px 0 6px}
+  header h1 .cn{color:var(--accent)}
+  header p{color:var(--muted);font-size:15px}
+  .hero{margin:36px auto 8px;max-width:430px}
+  .hero img{width:100%;border-radius:18px;display:block;box-shadow:0 18px 40px rgba(80,60,40,.18)}
+  .hero figcaption{text-align:center;color:var(--muted);font-size:13px;margin-top:12px}
+  .about{max-width:560px;margin:44px auto;text-align:center;font-size:16px}
+  .about .line{margin:6px 0}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0 8px}
+  .grid figure{background:var(--card);border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(80,60,40,.10)}
+  .grid img{width:100%;height:340px;object-fit:cover;display:block}
+  .grid figcaption{padding:10px 14px;font-size:13.5px;color:var(--muted);text-align:center}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:44px 0 56px}
+  footer .heart{color:var(--accent)}
+  @media (max-width:640px){
+    .grid{grid-template-columns:1fr}
+    .grid img{height:auto}
+    header h1{font-size:34px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="en">ahjiang.cv</div>
+    <h1>Ah Jiang <span class="cn">· 阿江</span></h1>
+    <p>住在这里的姑娘，喜欢好看的衣服，和慢悠悠的日子。</p>
+  </header>
+
+  <figure class="hero">
+    <img src="img/hero.jpg" alt="Ah Jiang">
+    <figcaption>黑裙子是我的战袍</figcaption>
+  </figure>
+
+  <section class="about">
+    <p class="line">白天是普通人，晚上是自己的主角。</p>
+    <p class="line">衣柜永远少一件，相机永远多一张。</p>
+    <p class="line">这里只放能见人的照片，放心看。</p>
+  </section>
+
+  <section class="grid">
+    <figure>
+      <img src="img/qipao.jpg" alt="墨绿旗袍">
+      <figcaption>墨绿 · 旧时光的味道</figcaption>
+    </figure>
+    <figure>
+      <img src="img/morning.jpg" alt="晨间穿搭">
+      <figcaption>出门前的五分钟</figcaption>
+    </figure>
+    <figure>
+      <img src="img/christmas.jpg" alt="圣诞礼盒">
+      <figcaption>十二月的礼物</figcaption>
+    </figure>
+  </section>
+
+  <footer>
+    <p>© 2026 Ah Jiang <span class="heart">♥</span> ahjiang.cv</p>
+  </footer>
+</div>
+</body>
+</html>
